@@ -155,6 +155,7 @@ My Solutions for DSA practice assignment
 | [0016-3sum-closest](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0031-next-permutation) |
 | [0041-first-missing-positive](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0053-maximum-subarray) |
@@ -474,6 +475,7 @@ My Solutions for DSA practice assignment
 | [0016-3sum-closest](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0086-partition-list) |
 | [0125-valid-palindrome](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0125-valid-palindrome) |
