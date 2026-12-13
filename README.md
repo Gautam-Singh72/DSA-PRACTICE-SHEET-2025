@@ -676,6 +676,7 @@ My Solutions for DSA practice assignment
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/1927-sum-game) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
