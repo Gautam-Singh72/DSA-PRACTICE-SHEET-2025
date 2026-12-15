@@ -37,10 +37,16 @@ public:
             for(int j=0; j<n; j++){
 
                 if(land[i][j]==1){
-                    queue<pair<int, int>> q;
-                    q.push({i, j});
+                    int r=i;
+                    int c=j;
+                    //greedy approach marking the farm visited when the first cell with val=1 is find 
+                    for(; r<m && land[r][j]; r++){
+                        for(c=j; c<n && land[r][c]; c++){
+                            land[r][c]=0;
+                        }
+                    }
 
-                    res.push_back(findCordinate(land, q));
+                    res.push_back({i, j, r-1, c-1});
                 }
             }
         }
