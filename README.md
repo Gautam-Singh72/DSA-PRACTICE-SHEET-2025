@@ -165,6 +165,7 @@ My Solutions for DSA practice assignment
 | [0056-merge-intervals](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0057-insert-interval) |
 | [0068-text-justification](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0068-text-justification) |
+| [0073-set-matrix-zeroes](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0074-search-a-2d-matrix) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -357,6 +358,7 @@ My Solutions for DSA practice assignment
 | [0003-longest-substring-without-repeating-characters](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0012-integer-to-roman) |
 | [0041-first-missing-positive](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0041-first-missing-positive) |
+| [0073-set-matrix-zeroes](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0139-word-break) |
@@ -709,6 +711,7 @@ My Solutions for DSA practice assignment
 | ------- |
 | [0048-rotate-image](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0074-search-a-2d-matrix) |
 | [0174-dungeon-game](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0174-dungeon-game) |
 | [0304-range-sum-query-2d-immutable](https://github.com/Gautam-Singh72/DSA-PRACTICE-SHEET-2025/tree/master/0304-range-sum-query-2d-immutable) |
